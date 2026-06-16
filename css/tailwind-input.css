@@ -1,0 +1,5 @@
+/* Tailwind entry point — compiled to css/tailwind.css by the CLI.
+   See README "Tailwind: production build" for the rebuild command. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

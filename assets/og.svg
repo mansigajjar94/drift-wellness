@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#f8f2ea"/>
+      <stop offset="55%" stop-color="#f5efe6"/>
+      <stop offset="100%" stop-color="#edf0e4"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="40%" cy="34%" r="70%">
+      <stop offset="0%" stop-color="#82a682"/>
+      <stop offset="70%" stop-color="#5d7d5d"/>
+      <stop offset="100%" stop-color="#4a6b4a"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6b8e6b" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#c8d4c0" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#f5efe6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="980" cy="500" r="380" fill="url(#halo)"/>
+
+  <!-- wordmark -->
+  <text x="90" y="120" font-family="Fraunces, Georgia, 'Times New Roman', serif"
+        font-size="40" font-weight="400" fill="#2d2a24">drift</text>
+  <circle cx="196" cy="108" r="5" fill="#6b8e6b"/>
+
+  <!-- kicker -->
+  <text x="92" y="250" font-family="Inter, system-ui, sans-serif" font-size="22"
+        letter-spacing="5" fill="#4a6b4a">A DAILY PRACTICE</text>
+
+  <!-- headline -->
+  <text x="88" y="350" font-family="Fraunces, Georgia, 'Times New Roman', serif"
+        font-size="104" font-weight="300" fill="#2d2a24">Stillness,</text>
+  <text x="88" y="460" font-family="Fraunces, Georgia, 'Times New Roman', serif"
+        font-size="104" font-weight="300" font-style="italic" fill="#2d2a24">in small doses.</text>
+
+  <!-- subhead -->
+  <text x="92" y="540" font-family="Inter, system-ui, sans-serif" font-size="26"
+        fill="#6b6357">Three minutes, once a day, when you can.</text>
+
+  <!-- breath orb, right -->
+  <g transform="translate(980, 300)">
+    <circle r="150" fill="none" stroke="#6b8e6b" stroke-width="2" opacity="0.30"/>
+    <circle r="110" fill="none" stroke="#6b8e6b" stroke-width="2.5" opacity="0.45"/>
+    <circle r="74" fill="url(#orb)"/>
+  </g>
+</svg>
