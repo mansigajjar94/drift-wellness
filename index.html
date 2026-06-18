@@ -33,9 +33,9 @@
   <!-- Tailwind: prebuilt, purged + minified by the CLI (no runtime CDN).
        Source: css/tailwind-input.css + tailwind.config.js → css/tailwind.css
        Rebuild command is in the README. -->
-  <link rel="stylesheet" href="css/tailwind.css" />
-  <link rel="stylesheet" href="css/style.css" />
-  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/tailwind.css?v=2" />
+  <link rel="stylesheet" href="css/style.css?v=2" />
+  <link rel="stylesheet" href="css/animations.css?v=2" />
 </head>
 
 <body>
@@ -170,7 +170,7 @@
           data-parallax="0.5"
           src="https://images.unsplash.com/photo-1523181349018-de4228d5e009?w=1600&q=80"
           alt="Soft daylight falling through sheer curtains into a calm room"
-          loading="lazy" decoding="async" />
+          decoding="async" fetchpriority="high" />
         <div class="fullbleed__caption">
           <p class="muted-italic" style="margin:0;">Morning light, before anything is asked of you.</p>
           <p class="font-sans" style="margin:0; font-size:0.72rem; letter-spacing:0.2em; text-transform:lowercase; opacity:0.7;">07:14</p>
@@ -337,7 +337,7 @@
               <img class="feel-row__img img-reveal" data-parallax="0.32"
                    src="https://images.unsplash.com/photo-1543773407-ebc74e2bc7ff?w=1000&q=80"
                    alt="A quiet morning still life — teapot and dried flowers in warm light"
-                   loading="lazy" decoding="async" />
+                   decoding="async" />
             </div>
             <div class="reveal slide-left delay-200">
               <p class="feel-time">morning · 07:14</p>
@@ -357,7 +357,7 @@
               <img class="feel-row__img img-reveal" data-parallax="0.32"
                    src="https://images.unsplash.com/photo-1563693998336-93c10e5d8f91?w=1000&q=80"
                    alt="A leafy plant in a room full of soft daylight"
-                   loading="lazy" decoding="async" />
+                   decoding="async" />
             </div>
           </div>
 
@@ -367,7 +367,7 @@
               <img class="feel-row__img img-reveal" data-parallax="0.32"
                    src="https://images.unsplash.com/photo-1705290304455-35ffb433f560?w=1000&q=80"
                    alt="Soft, rumpled linen in the warm light of evening"
-                   loading="lazy" decoding="async" />
+                   decoding="async" />
             </div>
             <div class="reveal slide-left delay-200">
               <p class="feel-time">evening · 22:45</p>
@@ -513,9 +513,9 @@
   <script src="https://code.jquery.com/jquery-3.7.1.min.js"
           integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
           crossorigin="anonymous"></script>
-  <script src="js/main.js"></script>
-  <script src="js/reveal.js"></script>
-  <script src="js/parallax.js"></script>
-  <script src="js/counters.js"></script>
+  <script src="js/main.js?v=2"></script>
+  <script src="js/reveal.js?v=2"></script>
+  <script src="js/parallax.js?v=2"></script>
+  <script src="js/counters.js?v=2"></script>
 </body>
 </html>
